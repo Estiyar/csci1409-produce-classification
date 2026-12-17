@@ -1,0 +1,10 @@
+run_name,model,seed,lr,epochs,augmentation,hardware,val_acc,val_macro_f1,test_acc,test_macro_f1
+cnn_seed42,cnn,42,0.001,10,True,Tesla T4,0.9586,0.9582,0.561,0.5453
+cnn_seed123,cnn,123,0.001,10,True,Tesla T4,0.9636,0.9636,0.628,0.5744
+cnn_seed2024,cnn,2024,0.001,10,True,Tesla T4,0.9603,0.9604,0.4878,0.4426
+resnet18_ft_seed42,resnet18,42,0.0001,8,True,Tesla T4,0.9967,0.9967,0.8841,0.8715
+resnet18_ft_seed123,resnet18,123,0.0001,8,True,Tesla T4,0.9983,0.9984,0.9024,0.8943
+resnet18_ft_seed2024,resnet18,2024,0.0001,8,True,Tesla T4,0.9983,0.9984,0.9146,0.9073
+resnet18_frozen_seed42,resnet18_frozen,42,0.001,8,True,Tesla T4,0.9868,0.9868,0.8354,0.7981
+resnet18_noaug_seed42,resnet18,42,0.0001,8,False,Tesla T4,0.9967,0.9967,0.878,0.8557
+resnet18_neg_highlr_seed42,resnet18,42,0.1,8,True,Tesla T4,0.8344,0.828,0.4268,0.3734

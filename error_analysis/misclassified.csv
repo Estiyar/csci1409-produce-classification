@@ -1,0 +1,15 @@
+filepath,true_label,pred_label,confidence
+test_set/apple/apple_006.jpg,apple,potato,0.3521
+test_set/apple/apple_007.jpg,apple,potato,0.5448
+test_set/apple/apple_008.jpg,apple,potato,0.7666
+test_set/apple/apple_009.jpg,apple,potato,0.8054
+test_set/apple/apple_010.jpg,apple,potato,0.5389
+test_set/apple/apple_011.jpg,apple,potato,0.6929
+test_set/apple/apple_013.jpg,apple,potato,0.7883
+test_set/apple/apple_025.jpg,apple,potato,0.5691
+test_set/apple/apple_026.jpg,apple,potato,0.8949
+test_set/apple/apple_027.jpg,apple,potato,0.9126
+test_set/apple/apple_028.jpg,apple,potato,0.8667
+test_set/apple/apple_029.jpg,apple,orange,0.8793
+test_set/apple/apple_030.jpg,apple,potato,0.4916
+test_set/apple/apple_032.jpg,apple,potato,0.997
